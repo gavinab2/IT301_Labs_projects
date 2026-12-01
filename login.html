@@ -71,9 +71,9 @@
                 const userDoc = await db.collection("users").doc(uid).get();
             const role = userDoc.data().role;
             if (role === "faculty") {
-                window.location.href = "faculty.html";
+                window.location.href = "Faculty.html";
             } else {
-                window.location.href = "student.html";
+                window.location.href = "Student.html";
             }
             } catch (error) {
                 message.textContent = "Login failed. Check your details.";
